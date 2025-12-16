@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
+API_URL = "https://shl-genai-api.onrender.com/recommend"
 
-API_URL = "http://localhost:8000/recommend"
 
 st.title("SHL GenAI Assessment Recommender")
 
